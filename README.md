@@ -4,7 +4,7 @@
 <h3 align="center">Business Analyst | Data Analytics | Business Intelligence</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=20&pause=1500&color=4479A1&center=true&vCenter=true&width=600&lines=Business+Information+Systems+Graduate;Turning+Data+into+Actionable+Insights;Business+Analysis+%7C+Data+Analytics;Building+Data-Driven+Solutions" alt="Professional Introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=20&pause=1500&color=4479A1&center=true&vCenter=true&width=600&lines=Turning+Data+into+Actionable+Insights;Business+Analysis+%7C+Data+Analytics;Building+Data-Driven+Solutions" alt="Professional Introduction" />
 </p>
 
 <p align="center">
